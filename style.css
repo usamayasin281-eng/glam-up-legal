@@ -1,0 +1,40 @@
+/* Glam up legal pages. One file, no scripts, no web fonts: nothing here can track a reader. */
+:root{color-scheme:light dark;--page:#fffaf8;--ink:#4a1f33;--soft:#75545f;--line:#f0d6db;--card:#fff1f2;--link:#a93e59;--gold:#8f6620}
+@media (prefers-color-scheme:dark){:root{--page:#211319;--ink:#f8e8ea;--soft:#d3b3bb;--line:#4b2f39;--card:#2f1c24;--link:#f6a9b8;--gold:#e2bf7c}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--page);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-wrap:break-word}
+header,main,footer{max-width:720px;margin:0 auto;padding:0 20px}
+header{padding-top:28px}
+.brand{font:600 22px/1.2 Georgia,"Times New Roman",serif;color:var(--ink);text-decoration:none;display:inline-block;padding:10px 0}
+.brand i{color:var(--gold)}
+h1{font:600 32px/1.2 Georgia,"Times New Roman",serif;margin:18px 0 6px}
+h2{font:600 22px/1.3 Georgia,"Times New Roman",serif;margin:40px 0 8px;scroll-margin-top:16px}
+h3{font-size:17px;margin:24px 0 4px}
+p,ul,ol{margin:10px 0}
+li{margin:6px 0}
+ul,ol{padding-left:22px}
+a{color:var(--link);text-underline-offset:3px}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
+.date{color:var(--soft);margin:0 0 20px}
+.short{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 20px;margin:20px 0}
+.wide{overflow-x:auto;margin:16px 0}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:15px;line-height:1.5}
+th,td{border-bottom:1px solid var(--line);padding:10px 12px 10px 0;text-align:left;vertical-align:top}
+th{font-weight:600}
+.cards{list-style:none;padding:0;margin:24px 0}
+.cards a{display:block;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 20px;margin:12px 0;text-decoration:none;color:var(--ink)}
+.cards b{display:block;color:var(--link);font-size:17px}
+.button{display:inline-block;background:#a93e59;color:#fff;text-decoration:none;font-weight:600;border-radius:999px;padding:14px 26px;margin:8px 0}
+footer{border-top:1px solid var(--line);margin-top:56px;padding-top:18px;padding-bottom:40px;color:var(--soft);font-size:15px}
+footer a{display:inline-block;padding:8px 14px 8px 0}
+/* On a phone each table row becomes a small block with its own labels, so nothing hides to the right. */
+@media (max-width:600px){
+table{min-width:0}
+table,tbody,tr,td{display:block}
+tr:first-child{position:absolute;left:-9999px}
+tr{border-bottom:1px solid var(--line);padding:12px 0}
+td{border:0;padding:2px 0}
+td:first-child{font-weight:600}
+td[data-l]:not(:first-child)::before{content:attr(data-l) ": ";color:var(--soft)}
+}
